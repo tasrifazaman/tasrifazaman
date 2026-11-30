@@ -1,66 +1,68 @@
-Hi there! 👋 I'm Jannatul Liya
+Hi, I'm Jannatul Liya 👋
 
-CSE Student | Aspiring Software Developer
+Computer Science & Engineering Student | Aspiring Software Developer
 
-Welcome to my GitHub profile!
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=120&section=header&text=Welcome%20to%20My%20GitHub&fontSize=28&fontColor=ffffff&animation=fadeIn" width="100%" />👩‍💻 About Me
 
-I'm a Computer Science and Engineering student at Bangladesh University of Business and Technology (BUBT), passionate about technology, programming, and problem-solving.
+I'm a Computer Science and Engineering student at Bangladesh University of Business and Technology (BUBT) with an interest in programming, technology, and software development.
 
-I enjoy learning new concepts, exploring software development, and building projects that help me improve my technical skills.
+I enjoy exploring new technologies, solving programming problems, and building projects that strengthen my technical knowledge.
 
----
-
-👩‍💻 About Me
-
-- 🎓 Studying Computer Science & Engineering at BUBT.
-- 💻 Interested in Software Development and Programming.
-- 🌱 Currently learning C++, Data Structures & Algorithms.
-- 🧠 Exploring Digital Logic Design and Computer Science fundamentals.
-- 🚀 Working on academic and personal projects.
-- 📚 Always eager to learn and improve.
-
----
+- 🎓 CSE Student at BUBT
+- 💻 Interested in Software Development
+- 🌱 Currently learning C++ and Data Structures & Algorithms
+- 🧠 Exploring Digital Logic Design and Computer Science fundamentals
+- 🚀 Building academic and personal projects
+- 📚 Always learning and improving
 
 🛠️ Skills & Technologies
 
-Programming & Development
+Programming Language
 
-- C++
+"C++" (https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-Tools & Technologies
+Tools & Platforms
 
-- Git & GitHub
-- Microsoft Word
-- Microsoft PowerPoint
-- LaTeX
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"LaTeX" (https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
----
+📂 Academic & Learning Projects
 
-📂 Projects
+Here are some projects I've worked on or explored through my academic journey:
 
-Some of my academic and learning projects:
+Project| Description| Technology
+Ambulance Booking System| Ambulance booking and management application| C++
+Sorting Algorithm Performance Analyzer| Exploring sorting algorithms and performance| C++
+Water Level Indicator| Electronics-based academic project| Digital Electronics
+Dust Sensor Project| Sensor-based electronics project| Electronics
 
-- Ambulance Booking System – A C++ based project for ambulance booking and management.
-- Sorting Algorithm Performance Analyzer – Exploring sorting algorithms and their performance.
-- Water Level Indicator – An electronics-based academic project.
-- Dust Sensor Project – An electronics and sensor-based project.
+🎯 Current Learning Goals
 
----
+- Strengthening programming fundamentals
+- Practicing Data Structures & Algorithms
+- Improving problem-solving skills
+- Learning software development workflows
+- Exploring collaborative development with GitHub
 
-🎯 Current Goals
+📊 GitHub Statistics
 
-- Strengthening my programming fundamentals.
-- Improving problem-solving skills.
-- Learning Data Structures & Algorithms.
-- Building practical software projects.
-- Exploring open-source collaboration.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tasrifazaman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tasrifazaman&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=tasrifazaman&theme=tokyonight&hide_border=true" width="80%" />
+</p>🌐 Connect With Me
 
----
+<p>
+  <a href="https://github.com/tasrifazaman">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>---
 
-📫 Connect With Me
-
-- GitHub: "@tasrifazaman" (https://github.com/tasrifazaman)
-
----
-
-⭐ "Learning continuously, building consistently, and growing through every project."
+<p align="center">
+  <i>"Learning continuously, building consistently, and growing every day."</i>
+</p><p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0f172a&height=90&section=footer" width="100%" />
+</p>
